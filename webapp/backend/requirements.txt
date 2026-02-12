@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+openai
+azure-identity
+azure-ai-evaluation
+python-dotenv

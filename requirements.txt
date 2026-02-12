@@ -1,0 +1,6 @@
+openai
+azure-identity
+azure-ai-evaluation
+promptflow
+python-dotenv
+# pip install --pre azure-ai-projects
